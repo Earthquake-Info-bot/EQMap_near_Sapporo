@@ -1,0 +1,1 @@
+# EQMap_near_Sapporo
